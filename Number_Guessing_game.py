@@ -2,9 +2,12 @@ from art import logo
 import random
 print(logo)
 def get_user_guess():
-    return  int(input("Choose a number between 1 to 10: "))
-   
-
+    while True:
+        try:
+            return  int(input("Choose a number between 1 to 10: "))        
+        except ValueError:
+            print("Invalid input. Please enter a valid number.")
+    
 def check_guess(guess_num ,user_num):
     if guess_num == user_num:
             print("Yayyy!! You guessed it right")

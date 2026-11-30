@@ -22,7 +22,7 @@ A simple command-line game built with Python. The computer picks a secret number
 - [x] Too high / too low hints
 - [x] Attempt counter
 - [x] Difficulty levels
-- [ ] Input error handling
+- [x] Input error handling
 - [ ] Play again option
 - [ ] High score
 
